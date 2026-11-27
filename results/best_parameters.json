@@ -1,0 +1,17 @@
+{
+    "Logistic Regression": {
+        "model__C": 10,
+        "model__solver": "lbfgs"
+    },
+    "Decision Tree": {
+        "model__criterion": "entropy",
+        "model__max_depth": 10,
+        "model__min_samples_split": 10
+    },
+    "Random Forest": {
+        "model__max_depth": 15,
+        "model__max_features": "sqrt",
+        "model__min_samples_split": 2,
+        "model__n_estimators": 100
+    }
+}
